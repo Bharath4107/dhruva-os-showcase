@@ -1,0 +1,18 @@
+---
+
+### Block 3 — `LICENSE` File (Copy & Paste)
+
+Default copyright already reserves all rights when no open-source license is granted, and adding this explicit `LICENSE` file makes it unmistakable to every visitor:
+
+```text
+Copyright (c) 2026 Bharat Chandra. All Rights Reserved.
+
+PROPRIETARY AND CONFIDENTIAL
+
+This repository serves solely as a public portfolio showcase and documentation hub for Dhruva OS.
+No license—express, implied, or otherwise—is granted to copy, fork, modify, merge, publish,
+distribute, sublicense, reverse-engineer, or commercially exploit any part of Dhruva OS, its
+architecture, designs, documentation, or underlying source code without prior explicit written
+permission from the copyright holder (Bharat Chandra).
+
+For evaluation, hiring reviews, or licensing inquiries, contact: bharath1074107@gmail.com
